@@ -852,8 +852,8 @@ ul { list-style: none; }
   .hero::after { background: linear-gradient(180deg, rgba(8,20,14,.25) 0%, rgba(8,20,14,.55) 45%, rgba(8,20,14,.88) 100%); }
   .hero-inner { padding: 120px 20px 56px; }
   .hero-sub { margin-top: 18px; line-height: 1.65; }
-  .hero-ctas { flex-direction: column; gap: 10px; margin-top: 32px; }
-  .hero-ctas .btn { width: 100%; padding: 15px 18px; }
+  .hero-ctas { flex-direction: row; flex-wrap: nowrap; gap: 10px; margin-top: 32px; }
+  .hero-ctas .btn { flex: 1 1 0; min-width: 0; padding: 14px 10px; white-space: nowrap; }
   .hero-label { display: none; }
   .section-head { text-align: left; }
   .section-head .section-lead { margin-left: 0; margin-right: 0; }
