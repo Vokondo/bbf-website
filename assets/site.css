@@ -492,18 +492,17 @@ ul { list-style: none; }
 .md-text li { font: 400 var(--fs-body)/1.6 var(--sans); color: var(--text); padding: 11px 0; border-bottom: 1px solid var(--line); }
 .md-result { margin: 32px -44px 0; padding: 20px 44px 22px; background: var(--brand); font: 600 var(--fs-body)/1.5 var(--sans); color: #fff; }
 .md-result span { display: block; font: 500 var(--fs-small)/1.5 var(--sans); color: rgba(255,255,255,.7); margin-bottom: 2px; }
-.ab.md-timing { background: linear-gradient(180deg, #12392a 0%, #0a2016 50%, #020a06 100%); }
+.ab.md-timing { background: #06160d; }
 .md-timing .section-title { color: #fff; }
 .md-timing .section-lead { color: rgba(255,255,255,.75); }
 .md-gantt { border-top: 1px solid rgba(255,255,255,.2); }
 .md-row { display: grid; grid-template-columns: 280px 1fr; gap: 48px; align-items: center; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,.2); }
-.md-time { font: 500 var(--fs-h3)/1.2 var(--sans); letter-spacing: -.015em; color: #fff; margin-bottom: 4px; }
-.md-row-text p:not(.md-time) { font: 400 var(--fs-small)/1.5 var(--sans); color: rgba(255,255,255,.7); }
+.md-time { font: 500 var(--fs-small)/1.4 var(--sans); color: rgba(255,255,255,.7); margin-bottom: 6px; }
+.md-row-text p:not(.md-time) { font: 600 var(--fs-h4)/1.35 var(--sans); letter-spacing: -.005em; color: #fff; }
 .md-track { position: relative; height: 10px; background: repeating-linear-gradient(90deg, rgba(255,255,255,.14) 0 1px, transparent 1px 20%); background-size: calc(100% + 1px) 100%; }
 .md-track::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid rgba(255,255,255,.2); }
 .md-bar { position: absolute; z-index: 1; top: 0; bottom: 0; background: rgba(255,255,255,.38); }
 .md-row.is-day .md-bar { width: 6px; margin-left: -1px; top: -7px; bottom: -7px; background: #fff; }
-.md-row.is-day .md-time { color: #fff; }
 .md-row.is-after .md-bar { background: rgba(255,255,255,.2); box-shadow: inset 0 0 0 1px rgba(255,255,255,.38); }
 .md-axis { border-bottom: 0; padding: 14px 0 0; }
 .md-axis .md-track { height: 18px; background: none; }
