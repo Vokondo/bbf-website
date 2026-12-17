@@ -16,6 +16,7 @@
 
   /* type */
   --sans: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
   --fs-hero: 44px;     /* homepage hero only */
   --fs-display: 30px;  /* page titles */
   --fs-h2: 28px;       /* section titles */
@@ -932,3 +933,6 @@ ul { list-style: none; }
 .footer .f-col .f-note { color: rgba(255,255,255,.5); }
 .footer .copy, .footer .to-top { color: rgba(255,255,255,.5); }
 .footer .copy a:hover, .footer .to-top:hover { color: #fff; }
+
+/* Type pairing: Space Grotesk for headings, Plus Jakarta Sans for everything else */
+h1, h2, h3, h4 { font-family: var(--display) !important; }
