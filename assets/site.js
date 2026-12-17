@@ -53,3 +53,10 @@
     });
   });
 }
+
+{
+  const qs = [...document.querySelectorAll('.ct-q')];
+  qs.forEach(d => d.addEventListener('toggle', () => {
+    if (d.open) qs.forEach(o => { if (o !== d) o.open = false; });
+  }));
+}
