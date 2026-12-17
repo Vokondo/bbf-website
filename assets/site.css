@@ -944,3 +944,4 @@ h1, h2, h3, h4 { font-family: var(--display) !important; }
 
 /* Desktop: show the sky on the office buildings photo */
 @media (min-width: 901px) { .engage-img img.pos-right { object-position: 88% 50%; } }
+@media (min-width: 901px) { .sub-pic img.pos-top { object-position: 50% 34%; } }
