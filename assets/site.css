@@ -937,3 +937,10 @@ ul { list-style: none; }
 
 /* Type pairing: Space Grotesk for headings, Plus Jakarta Sans for everything else */
 h1, h2, h3, h4 { font-family: var(--display) !important; }
+
+/* Subtle reveal on scroll (added by site.js; skipped for reduced motion) */
+.rv { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .8s cubic-bezier(.2,.7,.2,1) !important; }
+.rv.in { opacity: 1; transform: none; }
+
+/* Desktop: show the sky on the office buildings photo */
+@media (min-width: 901px) { .engage-img img.pos-right { object-position: 88% 50%; } }
