@@ -871,7 +871,7 @@ ul { list-style: none; }
   .hero h1 { order: 1; padding-top: 0; }
   .hero-sub { order: 2; margin-top: 14px; font-size: var(--fs-body); color: rgba(255,255,255,.85); }
   .hero-ctas { order: 3; }
-  .hero { min-height: calc(100svh - 60px); max-height: 760px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .hero { min-height: calc(84svh - 60px); max-height: 640px; display: flex; flex-direction: column; justify-content: flex-end; }
   .hero::after { background: linear-gradient(180deg, rgba(8,20,14,.25) 0%, rgba(8,20,14,.55) 45%, rgba(8,20,14,.88) 100%); }
   .hero-inner { padding: 120px 20px 56px; }
   .hero-sub { margin-top: 18px; line-height: 1.65; }
