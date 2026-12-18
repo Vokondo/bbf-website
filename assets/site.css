@@ -515,6 +515,10 @@ ul { list-style: none; }
 .ev-row:nth-child(n+3) .ev-act .btn { background: var(--yellow); color: var(--ink); }
 .ev-row:nth-child(n+3) .ev-act .btn:hover { background: #f0cc3e; }
 .ab.ev-how { background: var(--wine); }
+.ev-soon-top { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: start; }
+.ev-soon-top .section-title { max-width: 420px; }
+.ev-soon-text { padding-left: 40px; border-left: 1px dashed var(--dash); }
+.ev-soon-text p { font: 400 var(--fs-lead)/1.6 var(--sans); color: var(--text); max-width: 560px; margin-bottom: 28px; }
 .ev-how .section-title { color: #fff; }
 .ev-how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; }
 .ev-how-grid > div { padding-top: 20px; border-top: 1px dashed rgba(255,255,255,.28); }
@@ -693,7 +697,9 @@ ul { list-style: none; }
 
 /* ---------- Small tablet / large phone ---------- */
 @media (max-width: 900px) {
-  .ev-track { height: 600px; }
+  .ev-soon-top { grid-template-columns: 1fr; gap: 20px; }
+  .ev-soon-text { padding-left: 0; border-left: 0; }
+    .ev-track { height: 600px; }
   .ev-slide { padding: 24px 24px 100px; }
   .ev-slide-foot { flex-direction: column; align-items: flex-start; gap: 24px; }
   .ev-slide h3 { font-size: 24px; }
@@ -921,7 +927,7 @@ ul { list-style: none; }
   .sub .section-head { gap: 10px; }
   .engage-card { min-height: 360px; }
   .meet-card { min-height: 280px; }
-  .cta-img { min-height: 0; aspect-ratio: 1 / 1; padding: 40px 0; }
+  .cta-img { min-height: 0; aspect-ratio: 4 / 3; padding: 40px 0; }
   .cta-img h2 { margin-bottom: 22px; }
   .cta-lead { margin: -8px auto 24px; }
   .pillar-img { min-height: 200px; }
