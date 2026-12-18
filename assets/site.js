@@ -88,3 +88,30 @@
     });
   }
 }
+
+// Events slider: one event at a time, with previous/next controls and swipe.
+document.querySelectorAll('.ev-slider').forEach(slider => {
+  const slides = [...slider.querySelectorAll('.ev-slide')];
+  const count = slider.querySelector('.ev-count b');
+  let i = 0;
+  const show = n => {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => {
+      const on = k === i;
+      s.classList.toggle('is-on', on);
+      s.setAttribute('aria-hidden', on ? 'false' : 'true');
+      s.querySelectorAll('a').forEach(a => on ? a.removeAttribute('tabindex') : a.setAttribute('tabindex', '-1'));
+      if (on) s.querySelectorAll('img[loading="lazy"]').forEach(img => img.loading = 'eager');
+    });
+    if (count) count.textContent = i + 1;
+  };
+  slider.querySelector('.ev-prev')?.addEventListener('click', () => show(i - 1));
+  slider.querySelector('.ev-next')?.addEventListener('click', () => show(i + 1));
+  let x0 = null;
+  slider.addEventListener('pointerdown', e => { x0 = e.clientX; });
+  slider.addEventListener('pointerup', e => {
+    if (x0 === null) return;
+    const dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 50) show(i + (dx < 0 ? 1 : -1));
+  });
+});
