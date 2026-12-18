@@ -836,6 +836,10 @@ ul { list-style: none; }
 
 /* ---------- Phone ---------- */
 @media (max-width: 640px) {
+  .ev-track { height: 460px; }
+  .ev-slide { padding: 20px 20px 88px; }
+  .ev-slide-foot { gap: 20px; }
+  .ev-slide h3 { margin: 10px 0 12px; }
   .ev-row { grid-template-columns: 1fr; }
   .ev-pic { aspect-ratio: 5 / 2; }
   .ev-desc { display: none; }
@@ -1008,3 +1012,8 @@ h1, h2, h3, h4 { font-family: var(--display) !important; }
 
 /* Desktop: show the sky on the office buildings photo */
 @media (min-width: 901px) { .engage-img img.pos-right { object-position: 88% 50%; } }
+
+/* Very narrow phones: the event title wraps to more lines, so give the card a little more room */
+@media (max-width: 360px) {
+  .ev-track { height: 500px; }
+}
