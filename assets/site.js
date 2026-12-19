@@ -79,7 +79,9 @@
         setTimeout(() => done(el), 1200 + (parseInt(el.style.transitionDelay) || 0));
       });
     }, { rootMargin: '0px 0px -8% 0px' });
+    const phone = window.matchMedia('(max-width: 640px)').matches;
     document.querySelectorAll(SEL).forEach(el => {
+      if (phone && el.closest('[data-thesis-carousel]')) return;
       if (el.getBoundingClientRect().top < window.innerHeight * 0.92) return;
       const sibs = [...el.parentElement.children].filter(c => c.matches(SEL));
       el.style.transitionDelay = Math.min(sibs.indexOf(el), 3) * 90 + 'ms';
@@ -114,4 +116,65 @@ document.querySelectorAll('.ev-slider').forEach(slider => {
     const dx = e.clientX - x0; x0 = null;
     if (Math.abs(dx) > 50) show(i + (dx < 0 ? 1 : -1));
   });
+});
+
+// Home: on phones, the challenge and approach panels become a two-slide carousel.
+document.querySelectorAll('[data-thesis-carousel]').forEach(grid => {
+  const track = grid.querySelector('.thesis-track');
+  const cards = [...track.querySelectorAll('.thesis-card')];
+  const swaps = [...grid.querySelectorAll('.thesis-swap')];
+  const mq = window.matchMedia('(max-width: 640px)');
+  const ARIA = ['role', 'aria-roledescription', 'aria-label'];
+  let i = 0;
+  const show = (n, focus) => {
+    i = Math.max(0, Math.min(cards.length - 1, n));
+    grid.style.setProperty('--slide', i);
+    cards.forEach((c, k) => {
+      const on = k === i;
+      c.classList.toggle('is-off', !on);
+      c.inert = !on;
+      c.setAttribute('aria-hidden', on ? 'false' : 'true');
+    });
+    if (focus) cards[i].querySelector('.thesis-go')?.focus({ preventScroll: true });
+    grid.scrollLeft = 0;
+  };
+  const setup = () => {
+    const on = mq.matches;
+    grid.classList.toggle('is-carousel', on);
+    swaps.forEach(s => { s.hidden = !on; });
+    if (on) {
+      grid.setAttribute('role', 'region');
+      grid.setAttribute('aria-roledescription', 'carousel');
+      grid.setAttribute('aria-label', 'The challenge and our approach');
+      cards.forEach((c, k) => {
+        c.setAttribute('role', 'group');
+        c.setAttribute('aria-roledescription', 'slide');
+        c.setAttribute('aria-label', (k + 1) + ' of ' + cards.length);
+      });
+      show(i);
+    } else {
+      ARIA.forEach(a => grid.removeAttribute(a));
+      grid.style.removeProperty('--slide');
+      cards.forEach(c => {
+        c.classList.remove('is-off');
+        c.inert = false;
+        ARIA.concat('aria-hidden').forEach(a => c.removeAttribute(a));
+      });
+    }
+  };
+  grid.querySelectorAll('.thesis-go').forEach(b => b.addEventListener('click', () => show(+b.dataset.go, true)));
+  let x0 = null, y0 = null;
+  track.addEventListener('touchstart', e => {
+    if (!grid.classList.contains('is-carousel')) return;
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+  }, { passive: true });
+  track.addEventListener('touchend', e => {
+    if (x0 === null) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - x0, dy = t.clientY - y0;
+    x0 = y0 = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) show(i + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+  if (mq.addEventListener) mq.addEventListener('change', setup); else mq.addListener(setup);
+  setup();
 });
