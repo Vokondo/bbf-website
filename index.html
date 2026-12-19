@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261221k">
+<link rel="stylesheet" href="assets/site.css?v=20261221l">
 </head>
 <body class="home">
 
@@ -50,16 +50,21 @@
         <h2 class="section-title">The case for cooperation</h2>
         <p class="section-lead">Bridge Building Forum brings government, business, finance and communities to one table, so problems no single actor can solve get solved together.</p>
       </div>
-      <div class="thesis-grid">
-        <div class="thesis-card silo">
+      <div class="thesis-grid" data-thesis-carousel>
+        <div class="thesis-track">
+        <div class="thesis-card silo" id="thesis-challenge">
           <h3>The challenge</h3>
           <ul>
             <li>The actors who could solve a problem, in government, business, finance and communities, rarely work on it together.</li>
             <li>Stakeholders plan in parallel. Training is not aligned with labour market demand, and capital is priced on risks that are poorly understood.</li>
             <li>Without shared ownership, even well-designed initiatives struggle to be implemented.</li>
           </ul>
+          <div class="thesis-swap" hidden>
+            <span class="thesis-dots" aria-hidden="true"><i class="on"></i><i></i></span>
+            <button type="button" class="thesis-go" data-go="1" aria-controls="thesis-approach">Our approach<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+          </div>
         </div>
-        <div class="thesis-card bridge">
+        <div class="thesis-card bridge" id="thesis-approach">
           <h3>Our approach</h3>
           <p class="card-intro">Bringing the right people to the table takes more than an invitation. Every BBF convening is built on three principles:</p>
           <ul>
@@ -68,6 +73,11 @@
             <li><span><strong>Shared ownership:</strong> each party makes its own commitments, with a named owner and a timeline.</span></li>
           </ul>
           <p class="card-note">Formats are designed for each issue, from closed-door roundtables and site visits to working groups and community dialogues.</p>
+          <div class="thesis-swap" hidden>
+            <span class="thesis-dots" aria-hidden="true"><i></i><i class="on"></i></span>
+            <button type="button" class="thesis-go" data-go="0" aria-controls="thesis-challenge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>The challenge</button>
+          </div>
+        </div>
         </div>
       </div>
       <div class="thesis-foot"><a class="btn" href="about.html">More about BBF</a></div>
@@ -254,6 +264,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=20261221k"></script>
+<script src="assets/site.js?v=20261221l"></script>
 </body>
 </html>

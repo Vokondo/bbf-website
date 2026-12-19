@@ -1104,3 +1104,35 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .who-card { padding: 22px 16px; }
   .in-item, .ins-card { grid-template-columns: 92px 1fr; column-gap: 14px; }
 }
+
+/* ---------- Home: challenge and approach as a phone carousel ---------- */
+.thesis-track { display: contents; }
+.thesis-swap[hidden] { display: none; }
+@media (max-width: 640px) {
+  .thesis-grid.is-carousel { display: block; overflow: hidden; overflow: clip; }
+  .is-carousel .thesis-track { display: flex; align-items: stretch; transform: translateX(calc(var(--slide, 0) * -100%)); transition: transform .45s cubic-bezier(.2,.7,.2,1); touch-action: pan-y; }
+  .is-carousel .thesis-card { flex: 0 0 100%; min-width: 0; display: flex; flex-direction: column; }
+  .is-carousel .thesis-card.is-off { visibility: hidden; transition: visibility 0s linear .45s; }
+  .is-carousel .thesis-card > :nth-last-child(2) { margin-bottom: 16px; }
+  .thesis-swap { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px dashed var(--dash); }
+  .bridge .thesis-swap { border-top-color: rgba(255,255,255,.26); }
+  .thesis-dots { display: flex; align-items: center; gap: 6px; }
+  .thesis-dots i { width: 6px; height: 6px; border-radius: 3px; background: var(--dash); }
+  .thesis-dots i.on { width: 18px; background: var(--brand); }
+  .bridge .thesis-dots i { background: rgba(255,255,255,.3); }
+  .bridge .thesis-dots i.on { background: var(--green); }
+  .thesis-go {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px;
+    border: 0; border-radius: 2px; background: var(--brand); color: #fff;
+    font: 500 12px/1 var(--sans); letter-spacing: .01em; cursor: pointer; transition: background .2s;
+  }
+  .thesis-go:hover { background: var(--wine); }
+  .thesis-go svg { width: 14px; height: 14px; flex: none; }
+  .bridge .thesis-go { background: #fff; color: var(--ink); }
+  .bridge .thesis-go:hover { background: var(--cream); }
+  .thesis-go:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+  .bridge .thesis-go:focus-visible { outline-color: var(--yellow); }
+}
+@media (max-width: 640px) and (prefers-reduced-motion: reduce) {
+  .is-carousel .thesis-track { transition: none; }
+}
