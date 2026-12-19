@@ -1018,3 +1018,47 @@ h1, h2, h3, h4 { font-family: var(--display) !important; }
 
 /* Desktop: show the sky on the office buildings photo */
 @media (min-width: 901px) { .engage-img img.pos-right { object-position: 88% 50%; } }
+
+/* Stop iPhone Safari from enlarging text on its own */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+/* ---------- Phone size pass: calmer type, controls, media and spacing (all pages) ---------- */
+@media (max-width: 640px) {
+  :root { --fs-hero: 26px; --fs-display: 21px; --fs-h2: 20px; --fs-h3: 16.5px; --fs-h4: 15px; --fs-lead: 14px; --fs-body: 14px; --fs-small: 12px; }
+
+  /* header and menu */
+  html { scroll-padding-top: 56px; }
+  .header { height: 56px; }
+  .logo img { height: 32px; }
+  .nav { top: 56px; }
+  .nav a { font-size: 14.5px; padding: 11px 0; }
+  .hero, .sub-head { margin-top: 56px; }
+
+  /* buttons */
+  .btn { font-size: 12.5px; padding: 12px 16px; }
+  .hero-ctas .btn { padding: 12px 10px; }
+
+  /* home hero: shorter, no longer fills most of a tall screen */
+  .hero { min-height: calc(72svh - 56px); max-height: 540px; }
+  .hero-inner { padding: 96px 20px 44px; }
+  .hero-sub { margin-top: 14px; }
+  .hero-ctas { margin-top: 24px; }
+
+  /* section rhythm */
+  .thesis, .pillars, .engage, .method, .insights { padding: 48px 0; }
+  .ab { padding: 44px 0; }
+  .sub-head { padding-top: 28px; padding-bottom: 32px; }
+  .sub-body { padding: 44px 0 64px; }
+  .section-head, .ab .section-head { margin-bottom: 24px; }
+
+  /* cards and pictures */
+  .thesis-card { padding: 26px 20px 28px; }
+  .thesis-card h3 { margin-bottom: 18px; }
+  .pillar-img { min-height: 170px; }
+  .pillar-text { padding: 20px 18px 24px; }
+  .engage-card { min-height: 270px; }
+  .meet-card { min-height: 240px; }
+  .commit-tile { aspect-ratio: 16 / 10; }
+  .cta-img { aspect-ratio: 3 / 2; padding: 32px 0; }
+  .who-card { padding: 24px 18px; }
+}
