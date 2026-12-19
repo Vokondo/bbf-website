@@ -947,7 +947,10 @@ ul { list-style: none; }
   .ins-card h3 { padding: 0; font-size: var(--fs-body); line-height: 1.4; }
   .pl-banner { aspect-ratio: 4 / 3.2; }
   .pl-banner .section-title { font-size: var(--fs-h2); }
-  .actors > div { padding: 20px 16px; }
+  .actors { grid-template-columns: 1fr; }
+  .actors > div { padding: 20px 18px; display: grid; grid-template-columns: 2fr 3fr; column-gap: 16px; align-items: start; }
+  .actors > div:nth-child(1) { border-right: 1px solid var(--line); border-bottom: 0; }
+  .actors h3 { grid-row: 1 / span 2; margin-bottom: 0; }
   .actors p { font-size: var(--fs-small); line-height: 1.55; }
   .actors small { margin-top: 14px; padding-top: 10px; }
   .in-sub input { flex: none; height: 48px; }
