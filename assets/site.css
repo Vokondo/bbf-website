@@ -921,6 +921,8 @@ ul { list-style: none; }
   .md-text, .md-step:nth-child(even) .md-text { margin: -36px 12px 0; padding: 24px 20px 0; }
   .md-result { margin: 22px -20px 0; padding: 16px 20px 18px; }
   .f-top { padding: 36px 0 28px; }
+  .f-brand p { font-size: 12px; line-height: 1.55; }
+  .footer .f-top .f-brand p { color: rgba(255,255,255,.78); }
   .f-grid { gap: 26px; padding: 28px 0 32px; }
 
   /* phone consistency pass */
