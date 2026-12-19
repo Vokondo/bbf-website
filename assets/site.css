@@ -539,7 +539,7 @@ ul { list-style: none; }
 .md-step:is(:nth-child(2), :nth-child(3)) .md-count { color: rgba(255,255,255,.6); }
 .md-step:is(:nth-child(2), :nth-child(3)) .md-text h3 { color: #fff; }
 .md-step:is(:nth-child(2), :nth-child(3)) :is(.md-lead, li) { color: rgba(255,255,255,.8); }
-.md-step:is(:nth-child(2), :nth-child(3)) :is(ul, li) { border-color: rgba(255,255,255,.28); }
+.md-step:is(:nth-child(2), :nth-child(3)) :is(ul, li) { border-color: rgba(255,255,255,.16); }
 .md-step:is(:nth-child(2), :nth-child(3)) .md-result { background: var(--yellow); color: var(--ink); }
 .md-step:is(:nth-child(2), :nth-child(3)) .md-result span { color: rgba(17,17,17,.62); }
 .md-count { font: 500 var(--fs-small)/1.5 var(--sans); color: var(--muted); margin-bottom: 8px; }
@@ -552,12 +552,12 @@ ul { list-style: none; }
 .ab.md-timing { background: var(--wine); }
 .md-timing .section-title { color: #fff; }
 .md-timing .section-lead { color: rgba(255,255,255,.75); }
-.md-gantt { border-top: 1px dashed rgba(255,255,255,.28); }
-.md-row { display: grid; grid-template-columns: 280px 1fr; gap: 48px; align-items: center; padding: 24px 0; border-bottom: 1px dashed rgba(255,255,255,.28); }
+.md-gantt { border-top: 1px dashed rgba(255,255,255,.16); }
+.md-row { display: grid; grid-template-columns: 280px 1fr; gap: 48px; align-items: center; padding: 24px 0; border-bottom: 1px dashed rgba(255,255,255,.16); }
 .md-time { font: 500 var(--fs-small)/1.4 var(--sans); color: rgba(255,255,255,.7); margin-bottom: 6px; }
 .md-row-text p:not(.md-time) { font: 600 var(--fs-h4)/1.35 var(--sans); letter-spacing: -.005em; color: #fff; }
 .md-track { position: relative; height: 10px; background: repeating-linear-gradient(90deg, rgba(255,255,255,.14) 0 1px, transparent 1px 20%); background-size: calc(100% + 1px) 100%; }
-.md-track::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px dashed rgba(255,255,255,.28); }
+.md-track::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px dashed rgba(255,255,255,.16); }
 .md-bar { position: absolute; z-index: 1; top: 0; bottom: 0; background: rgba(255,255,255,.38); }
 .md-row.is-day .md-bar { width: 6px; margin-left: -1px; top: -7px; bottom: -7px; background: #fff; }
 .md-row.is-after .md-bar { background: rgba(255,255,255,.2); box-shadow: inset 0 0 0 1px rgba(255,255,255,.38); }
