@@ -1122,12 +1122,12 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .bridge .thesis-dots i { background: rgba(255,255,255,.3); }
   .bridge .thesis-dots i.on { background: var(--green); }
   .thesis-go {
-    display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px;
+    display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0;
     border: 0; border-radius: 2px; background: var(--brand); color: #fff;
     font: 500 12px/1 var(--sans); letter-spacing: .01em; cursor: pointer; transition: background .2s;
   }
   .thesis-go:hover { background: var(--wine); }
-  .thesis-go svg { width: 14px; height: 14px; flex: none; }
+  .thesis-go svg { width: 16px; height: 16px; }
   .bridge .thesis-go { background: #fff; color: var(--ink); }
   .bridge .thesis-go:hover { background: var(--cream); }
   .thesis-go:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
