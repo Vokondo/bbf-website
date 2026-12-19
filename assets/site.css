@@ -123,8 +123,7 @@ ul { list-style: none; }
 .thesis { background: var(--ash); padding: 128px 0; border-top: 1px dashed var(--dash); }
 .thesis-grid { display: grid; grid-template-columns: 1fr 1fr; }
 .thesis-card { padding: 48px 48px 52px; }
-.thesis-card.silo { background: var(--yellow); }
-.thesis-card.silo li { color: #3a3a2a; border-color: rgba(17,17,17,.25); }
+.thesis-card.silo { background: #fff; }
 .thesis-card.bridge { background: var(--wine); color: #fff; }
 .thesis-card h3 { font: 500 var(--fs-h3)/1.2 var(--sans); letter-spacing: -.015em; color: var(--ink); margin-bottom: 24px; }
 .thesis-card.bridge h3 { color: #fff; }
@@ -1116,13 +1115,10 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .is-carousel .thesis-card.is-off { visibility: hidden; transition: visibility 0s linear .45s; }
   .is-carousel .thesis-card > :nth-last-child(2) { margin-bottom: 16px; }
   .thesis-swap { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px dashed var(--dash); }
-  .silo .thesis-swap { border-top-color: rgba(17,17,17,.25); }
   .bridge .thesis-swap { border-top-color: rgba(255,255,255,.26); }
   .thesis-dots { display: flex; align-items: center; gap: 6px; }
   .thesis-dots i { width: 6px; height: 6px; border-radius: 3px; background: var(--dash); }
   .thesis-dots i.on { width: 18px; background: var(--brand); }
-  .silo .thesis-dots i { background: rgba(17,17,17,.22); }
-  .silo .thesis-dots i.on { background: var(--brand); }
   .bridge .thesis-dots i { background: rgba(255,255,255,.3); }
   .bridge .thesis-dots i.on { background: var(--green); }
   .thesis-go {
