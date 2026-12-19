@@ -182,7 +182,7 @@ ul { list-style: none; }
 .engage-img .ph { background: #8a8d94; transition: transform .6s ease; }
 .engage-card:hover .engage-img .ph { transform: scale(1.03); }
 .engage-body { flex: 1; padding: 30px 28px 32px; display: flex; flex-direction: column; color: #fff; }
-.engage-body h3 { font: 500 var(--fs-h3)/1.2 var(--sans); letter-spacing: -.015em; color: #fff; padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px dashed rgba(255,255,255,.3); }
+.engage-body h3 { font: 600 var(--fs-h4)/1.3 var(--sans); letter-spacing: -.01em; color: #fff; padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px dashed rgba(255,255,255,.3); }
 .engage-body > p { font: 400 var(--fs-body)/1.6 var(--sans); color: rgba(255,255,255,.8); margin-bottom: 26px; }
 .engage-body .btn { align-self: flex-start; margin-top: auto; background: var(--yellow); color: var(--ink); }
 .engage-body .btn:hover { background: #fff; color: var(--ink); }
@@ -354,6 +354,7 @@ ul { list-style: none; }
 .fmt small { display: block; font: 500 var(--fs-small)/1.5 var(--sans); color: var(--muted); }
 .fmt h3 { font: 500 var(--fs-h3)/1.2 var(--sans); letter-spacing: -.015em; color: var(--brand); margin-top: 6px; padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px dashed var(--dash); }
 .fmt p { font: 400 var(--fs-body)/1.6 var(--sans); color: var(--text); }
+@media (min-width: 901px) { .fmt h3 { font: 600 var(--fs-h4)/1.3 var(--sans); letter-spacing: -.01em; color: var(--ink); } }
 .section-title.one-line { white-space: nowrap; }
 
 
@@ -938,7 +939,7 @@ ul { list-style: none; }
   .section-head .section-lead { margin-left: 0; margin-right: 0; }
   .engage-img { aspect-ratio: 16 / 9; }
   .engage-body { padding: 22px 20px 24px; }
-  .engage-body h3 { font-size: var(--fs-h4); padding-bottom: 12px; margin-bottom: 12px; }
+  .engage-body h3 { padding-bottom: 12px; margin-bottom: 12px; }
   .engage-body > p { margin-bottom: 18px; }
   .ins-list { gap: 0; }
   .ins-card { display: grid; grid-template-columns: 104px 1fr; column-gap: 16px; align-content: start; background: none; border: 0; border-top: 1px dashed var(--dash); border-radius: 0; padding: 16px 0; }
